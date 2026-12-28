@@ -73,11 +73,13 @@ DOMAIN-SUFFIX,mkb.ru
 # --- Банк ДОМ.РФ ---
 DOMAIN-SUFFIX,domrfbank.ru
 
-# --- Озон Банк и Яндекс Пэй ---
+# --- Озон Банк, Яндекс Пэй и авторизация Яндекс ID ---
 DOMAIN-SUFFIX,finance.ozon.ru
 DOMAIN-SUFFIX,bank.yandex.ru
 DOMAIN-SUFFIX,pay.yandex.ru
 DOMAIN-SUFFIX,id.yandex.ru
+DOMAIN-SUFFIX,passport.yandex.ru
+DOMAIN-SUFFIX,sso.yandex.ru
 
 # --- Уралсиб, Банк Санкт-Петербург, Ак Барс, МТС Банк, Почта Банк, ОТП и брокеры ---
 DOMAIN-SUFFIX,uralsib.ru

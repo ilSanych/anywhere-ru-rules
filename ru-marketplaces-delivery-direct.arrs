@@ -1,6 +1,7 @@
 # Anywhere Routing Rule Set (.arrs)
 # Прямые маршруты (DIRECT) для российских маркетплейсов, классифайдов и служб доставки.
 # После импорта в Anywhere назначьте этому набору политику Direct и разместите выше общих прокси-правил.
+# Используется DOMAIN-SUFFIX, чтобы покрывать основные домены, поддомены и API.
 
 # --- Ozon ---
 DOMAIN-SUFFIX,ozon.ru
@@ -13,11 +14,13 @@ DOMAIN-SUFFIX,wb.ru
 DOMAIN-SUFFIX,wbbasket.ru
 DOMAIN-SUFFIX,wbstatic.net
 
-# --- Яндекс Маркет, Еда, Лавка, Доставка ---
+# --- Яндекс Маркет, Еда, Лавка, Доставка и авторизация ---
 DOMAIN-SUFFIX,market.yandex.ru
 DOMAIN-SUFFIX,eda.yandex.ru
 DOMAIN-SUFFIX,lavka.yandex.ru
 DOMAIN-SUFFIX,dostavka.yandex.ru
+DOMAIN-SUFFIX,passport.yandex.ru
+DOMAIN-SUFFIX,sso.yandex.ru
 DOMAIN-SUFFIX,yastatic.net
 DOMAIN-SUFFIX,yandex.net
 

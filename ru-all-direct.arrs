@@ -1,0 +1,245 @@
+# Anywhere Routing Rule Set (.arrs)
+# Объединённый набор прямых маршрутов (DIRECT) для российских банков, госсервисов, маркетплейсов, транспорта, операторов связи и медиасервисов.
+# После импорта в Anywhere назначьте этому набору политику Direct и разместите выше общих прокси-правил.
+# Используется DOMAIN-SUFFIX, чтобы покрывать основные домены, поддомены и API.
+# Если подключаете этот файл, отдельные наборы ru-*-direct.arrs добавлять не нужно.
+
+# --- Сбербанк и экосистема Сбера ---
+DOMAIN-SUFFIX,sberbank.ru
+DOMAIN-SUFFIX,sberbank.com
+DOMAIN-SUFFIX,sber.ru
+DOMAIN-SUFFIX,sbol.ru
+DOMAIN-SUFFIX,sberdevices.ru
+DOMAIN-SUFFIX,sberid.ru
+DOMAIN-SUFFIX,sberpay.ru
+DOMAIN-SUFFIX,sbercloud.ru
+DOMAIN-SUFFIX,sberbank-ast.ru
+DOMAIN-SUFFIX,sberbank-insurance.ru
+DOMAIN-SUFFIX,sberbank-tele.com
+DOMAIN-SUFFIX,sbermobile.ru
+DOMAIN-SUFFIX,sberprime.ru
+DOMAIN-SUFFIX,spasibosberbank.ru
+DOMAIN-SUFFIX,domclick.ru
+
+# --- СБП, НСПК и платёжная инфраструктура РФ ---
+DOMAIN-SUFFIX,nspk.ru
+DOMAIN-SUFFIX,mirconnect.ru
+DOMAIN-SUFFIX,mironline.ru
+DOMAIN-SUFFIX,privetmir.ru
+DOMAIN-SUFFIX,vamprivet.ru
+DOMAIN-SUFFIX,cbr.ru
+
+# --- Т-Банк (Тинькофф) ---
+DOMAIN-SUFFIX,tbank.ru
+DOMAIN-SUFFIX,tinkoff.ru
+DOMAIN-SUFFIX,tcsbank.ru
+DOMAIN-SUFFIX,cdn-tinkoff.ru
+DOMAIN-SUFFIX,t-static.ru
+
+# --- ВТБ ---
+DOMAIN-SUFFIX,vtb.ru
+DOMAIN-SUFFIX,vtb24.ru
+DOMAIN-SUFFIX,vtbbo.ru
+DOMAIN-SUFFIX,vtblife.ru
+DOMAIN-SUFFIX,bm.ru
+
+# --- Альфа-Банк ---
+DOMAIN-SUFFIX,alfabank.ru
+DOMAIN-SUFFIX,alfadirect.ru
+DOMAIN-SUFFIX,alfastrah.ru
+DOMAIN-SUFFIX,alfaclick.ru
+
+# --- Газпромбанк ---
+DOMAIN-SUFFIX,gazprombank.ru
+DOMAIN-SUFFIX,gpb.ru
+DOMAIN-SUFFIX,gazprompay.ru
+
+# --- Райффайзенбанк ---
+DOMAIN-SUFFIX,raiffeisen.ru
+DOMAIN-SUFFIX,raif.ru
+
+# --- Промсвязьбанк (ПСБ) ---
+DOMAIN-SUFFIX,psbank.ru
+
+# --- Совкомбанк и Халва ---
+DOMAIN-SUFFIX,sovcombank.ru
+DOMAIN-SUFFIX,halvacard.ru
+
+# --- Россельхозбанк (РСХБ) ---
+DOMAIN-SUFFIX,rshb.ru
+
+# --- Московский кредитный банк (МКБ) ---
+DOMAIN-SUFFIX,mkb.ru
+
+# --- Банк ДОМ.РФ ---
+DOMAIN-SUFFIX,domrfbank.ru
+
+# --- Яндекс Пэй и авторизация Яндекс ID ---
+DOMAIN-SUFFIX,bank.yandex.ru
+DOMAIN-SUFFIX,pay.yandex.ru
+DOMAIN-SUFFIX,id.yandex.ru
+DOMAIN-SUFFIX,passport.yandex.ru
+DOMAIN-SUFFIX,sso.yandex.ru
+
+# --- Уралсиб, Банк Санкт-Петербург, Ак Барс, МТС Банк, Почта Банк, ОТП и брокеры ---
+DOMAIN-SUFFIX,uralsib.ru
+DOMAIN-SUFFIX,bspb.ru
+DOMAIN-SUFFIX,akbars.ru
+DOMAIN-SUFFIX,mtsbank.ru
+DOMAIN-SUFFIX,pochtabank.ru
+DOMAIN-SUFFIX,otpbank.ru
+DOMAIN-SUFFIX,rencredit.ru
+DOMAIN-SUFFIX,bcs.ru
+DOMAIN-SUFFIX,finam.ru
+
+# --- Госуслуги и инфраструктура портала ---
+DOMAIN-SUFFIX,gosuslugi.ru
+DOMAIN-SUFFIX,gu-st.ru
+
+# --- ФНС России и налоговые сервисы ---
+DOMAIN-SUFFIX,nalog.gov.ru
+DOMAIN-SUFFIX,nalog.ru
+
+# --- Социальный фонд, ГИС ГМП, ФССП и смежные ведомства ---
+DOMAIN-SUFFIX,sfr.gov.ru
+DOMAIN-SUFFIX,pfr.gov.ru
+DOMAIN-SUFFIX,fss.ru
+DOMAIN-SUFFIX,fssp.gov.ru
+DOMAIN-SUFFIX,roskazna.gov.ru
+DOMAIN-SUFFIX,zakupki.gov.ru
+DOMAIN-SUFFIX,rosreestr.gov.ru
+DOMAIN-SUFFIX,mvd.ru
+DOMAIN-SUFFIX,gibdd.ru
+DOMAIN-SUFFIX,mos.ru
+
+# --- Ozon ---
+DOMAIN-SUFFIX,ozon.ru
+DOMAIN-SUFFIX,ozone.ru
+DOMAIN-SUFFIX,ozonusercontent.com
+
+# --- Wildberries ---
+DOMAIN-SUFFIX,wildberries.ru
+DOMAIN-SUFFIX,wb.ru
+DOMAIN-SUFFIX,wbbasket.ru
+DOMAIN-SUFFIX,wbstatic.net
+
+# --- Яндекс Маркет, Еда, Лавка, Доставка ---
+DOMAIN-SUFFIX,market.yandex.ru
+DOMAIN-SUFFIX,eda.yandex.ru
+DOMAIN-SUFFIX,lavka.yandex.ru
+DOMAIN-SUFFIX,dostavka.yandex.ru
+DOMAIN-SUFFIX,yastatic.net
+DOMAIN-SUFFIX,yandex.net
+
+# --- Мегамаркет, Купер, Самокат ---
+DOMAIN-SUFFIX,megamarket.ru
+DOMAIN-SUFFIX,kuper.ru
+DOMAIN-SUFFIX,sbermarket.ru
+DOMAIN-SUFFIX,samokat.ru
+
+# --- Авито и Юла ---
+DOMAIN-SUFFIX,avito.ru
+DOMAIN-SUFFIX,avito.st
+DOMAIN-SUFFIX,youla.ru
+
+# --- Lamoda, Детский мир, DNS, М.Видео, Эльдорадо, Ситилинк, ВсеИнструменты ---
+DOMAIN-SUFFIX,lamoda.ru
+DOMAIN-SUFFIX,detmir.ru
+DOMAIN-SUFFIX,dns-shop.ru
+DOMAIN-SUFFIX,mvideo.ru
+DOMAIN-SUFFIX,eldorado.ru
+DOMAIN-SUFFIX,citilink.ru
+DOMAIN-SUFFIX,vseinstrumenti.ru
+
+# --- Службы доставки и логистика ---
+DOMAIN-SUFFIX,cdek.ru
+DOMAIN-SUFFIX,pochta.ru
+DOMAIN-SUFFIX,boxberry.ru
+DOMAIN-SUFFIX,5post.ru
+DOMAIN-SUFFIX,dellin.ru
+DOMAIN-SUFFIX,pecom.ru
+DOMAIN-SUFFIX,dpd.ru
+
+# --- 2ГИС ---
+DOMAIN-SUFFIX,2gis.ru
+DOMAIN-SUFFIX,2gis.com
+DOMAIN-SUFFIX,2gis.kz
+DOMAIN-SUFFIX,2gis.by
+
+# --- Яндекс Карты, Навигатор, Транспорт, Go, Драйв ---
+DOMAIN-SUFFIX,maps.yandex.ru
+DOMAIN-SUFFIX,api-maps.yandex.ru
+DOMAIN-SUFFIX,taxi.yandex.ru
+DOMAIN-SUFFIX,go.yandex
+DOMAIN-SUFFIX,drive.yandex.ru
+DOMAIN-SUFFIX,rasp.yandex.ru
+DOMAIN-SUFFIX,travel.yandex.ru
+
+# --- Такси и каршеринг ---
+DOMAIN-SUFFIX,taximaxim.ru
+DOMAIN-SUFFIX,taxsee.com
+DOMAIN-SUFFIX,city-mobil.ru
+DOMAIN-SUFFIX,delimobil.ru
+DOMAIN-SUFFIX,belkacar.ru
+DOMAIN-SUFFIX,citydrive.ru
+
+# --- РЖД, пригородные поезда и автобусы ---
+DOMAIN-SUFFIX,rzd.ru
+DOMAIN-SUFFIX,central-ppk.ru
+DOMAIN-SUFFIX,tutu.ru
+DOMAIN-SUFFIX,busfor.ru
+
+# --- Авиабилеты, авиакомпании и отели ---
+DOMAIN-SUFFIX,aviasales.ru
+DOMAIN-SUFFIX,avs.io
+DOMAIN-SUFFIX,aeroflot.ru
+DOMAIN-SUFFIX,s7.ru
+DOMAIN-SUFFIX,pobeda.aero
+DOMAIN-SUFFIX,uralairlines.ru
+DOMAIN-SUFFIX,utair.ru
+DOMAIN-SUFFIX,nordwindairlines.ru
+DOMAIN-SUFFIX,smartavia.ru
+DOMAIN-SUFFIX,rossiya-airlines.com
+DOMAIN-SUFFIX,ostrovok.ru
+DOMAIN-SUFFIX,onetwotrip.com
+
+# --- Мобильные операторы и провайдеры связи ---
+DOMAIN-SUFFIX,mts.ru
+DOMAIN-SUFFIX,megafon.ru
+DOMAIN-SUFFIX,beeline.ru
+DOMAIN-SUFFIX,t2.ru
+DOMAIN-SUFFIX,tele2.ru
+DOMAIN-SUFFIX,yota.ru
+DOMAIN-SUFFIX,rt.ru
+DOMAIN-SUFFIX,rostelecom.ru
+DOMAIN-SUFFIX,ttk.ru
+DOMAIN-SUFFIX,dom.ru
+DOMAIN-SUFFIX,ertelecom.ru
+
+# --- VK, Одноклассники, Mail.ru и Дзен ---
+DOMAIN-SUFFIX,vk.com
+DOMAIN-SUFFIX,vk.ru
+DOMAIN-SUFFIX,vkvideo.ru
+DOMAIN-SUFFIX,vk-portal.net
+DOMAIN-SUFFIX,userapi.com
+DOMAIN-SUFFIX,vkuseraudio.net
+DOMAIN-SUFFIX,vkuservideo.net
+DOMAIN-SUFFIX,ok.ru
+DOMAIN-SUFFIX,mycdn.me
+DOMAIN-SUFFIX,mail.ru
+DOMAIN-SUFFIX,imgsmail.ru
+DOMAIN-SUFFIX,dzen.ru
+DOMAIN-SUFFIX,dzeninfra.ru
+
+# --- Кинопоиск, Яндекс Музыка, Иви, Wink, Kion, Premier, Start, Rutube, Звук, Okko ---
+DOMAIN-SUFFIX,kinopoisk.ru
+DOMAIN-SUFFIX,music.yandex.ru
+DOMAIN-SUFFIX,ivi.ru
+DOMAIN-SUFFIX,wink.ru
+DOMAIN-SUFFIX,kion.ru
+DOMAIN-SUFFIX,premier.one
+DOMAIN-SUFFIX,start.ru
+DOMAIN-SUFFIX,rutube.ru
+DOMAIN-SUFFIX,smotrim.ru
+DOMAIN-SUFFIX,zvuk.com
+DOMAIN-SUFFIX,okko.tv
