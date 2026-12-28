@@ -1,0 +1,91 @@
+# Anywhere Routing Rule Set (.arrs)
+# Прямые маршруты (DIRECT) для Сбербанка, СБП, НСПК и основных российских банков.
+# После импорта в Anywhere назначьте этому набору политику Direct и разместите выше общих прокси-правил.
+# Используется DOMAIN-SUFFIX, чтобы покрывать основные домены, поддомены и API.
+
+# --- Сбербанк и экосистема Сбера ---
+DOMAIN-SUFFIX,sberbank.ru
+DOMAIN-SUFFIX,sberbank.com
+DOMAIN-SUFFIX,sber.ru
+DOMAIN-SUFFIX,sbol.ru
+DOMAIN-SUFFIX,sberdevices.ru
+DOMAIN-SUFFIX,sberid.ru
+DOMAIN-SUFFIX,sberpay.ru
+DOMAIN-SUFFIX,sbercloud.ru
+DOMAIN-SUFFIX,sberbank-ast.ru
+DOMAIN-SUFFIX,sberbank-insurance.ru
+DOMAIN-SUFFIX,sberbank-tele.com
+DOMAIN-SUFFIX,sbermobile.ru
+DOMAIN-SUFFIX,sberprime.ru
+DOMAIN-SUFFIX,spasibosberbank.ru
+DOMAIN-SUFFIX,domclick.ru
+
+# --- СБП, НСПК и платёжная инфраструктура РФ ---
+DOMAIN-SUFFIX,nspk.ru
+DOMAIN-SUFFIX,mirconnect.ru
+DOMAIN-SUFFIX,mironline.ru
+DOMAIN-SUFFIX,privetmir.ru
+DOMAIN-SUFFIX,vamprivet.ru
+DOMAIN-SUFFIX,cbr.ru
+
+# --- Т-Банк (Тинькофф) ---
+DOMAIN-SUFFIX,tbank.ru
+DOMAIN-SUFFIX,tinkoff.ru
+DOMAIN-SUFFIX,tcsbank.ru
+DOMAIN-SUFFIX,cdn-tinkoff.ru
+DOMAIN-SUFFIX,t-static.ru
+
+# --- ВТБ ---
+DOMAIN-SUFFIX,vtb.ru
+DOMAIN-SUFFIX,vtb24.ru
+DOMAIN-SUFFIX,vtbbo.ru
+DOMAIN-SUFFIX,vtblife.ru
+DOMAIN-SUFFIX,bm.ru
+
+# --- Альфа-Банк ---
+DOMAIN-SUFFIX,alfabank.ru
+DOMAIN-SUFFIX,alfadirect.ru
+DOMAIN-SUFFIX,alfastrah.ru
+DOMAIN-SUFFIX,alfaclick.ru
+
+# --- Газпромбанк ---
+DOMAIN-SUFFIX,gazprombank.ru
+DOMAIN-SUFFIX,gpb.ru
+DOMAIN-SUFFIX,gazprompay.ru
+
+# --- Райффайзенбанк ---
+DOMAIN-SUFFIX,raiffeisen.ru
+DOMAIN-SUFFIX,raif.ru
+
+# --- Промсвязьбанк (ПСБ) ---
+DOMAIN-SUFFIX,psbank.ru
+
+# --- Совкомбанк и Халва ---
+DOMAIN-SUFFIX,sovcombank.ru
+DOMAIN-SUFFIX,halvacard.ru
+
+# --- Россельхозбанк (РСХБ) ---
+DOMAIN-SUFFIX,rshb.ru
+
+# --- Московский кредитный банк (МКБ) ---
+DOMAIN-SUFFIX,mkb.ru
+
+# --- Банк ДОМ.РФ ---
+DOMAIN-SUFFIX,domrfbank.ru
+
+# --- Озон Банк и Яндекс Пэй ---
+DOMAIN-SUFFIX,finance.ozon.ru
+DOMAIN-SUFFIX,bank.yandex.ru
+DOMAIN-SUFFIX,pay.yandex.ru
+DOMAIN-SUFFIX,id.yandex.ru
+
+# --- Уралсиб, Банк Санкт-Петербург, Ак Барс, МТС Банк, Почта Банк, ОТП и брокеры ---
+DOMAIN-SUFFIX,uralsib.ru
+DOMAIN-SUFFIX,bspb.ru
+DOMAIN-SUFFIX,akbars.ru
+DOMAIN-SUFFIX,mtsbank.ru
+DOMAIN-SUFFIX,pochtabank.ru
+DOMAIN-SUFFIX,otpbank.ru
+DOMAIN-SUFFIX,rencredit.ru
+DOMAIN-SUFFIX,bcs.ru
+DOMAIN-SUFFIX,finam.ru

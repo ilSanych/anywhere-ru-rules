@@ -1,0 +1,48 @@
+# Anywhere Routing Rule Set (.arrs)
+# Прямые маршруты (DIRECT) для навигации, карт, такси, каршеринга и авиа/ЖД билетов в РФ.
+# После импорта в Anywhere назначьте этому набору политику Direct и разместите выше общих прокси-правил.
+
+# --- 2ГИС ---
+DOMAIN-SUFFIX,2gis.ru
+DOMAIN-SUFFIX,2gis.com
+DOMAIN-SUFFIX,2gis.kz
+DOMAIN-SUFFIX,2gis.by
+
+# --- Яндекс Карты, Навигатор, Транспорт, Go, Драйв ---
+DOMAIN-SUFFIX,maps.yandex.ru
+DOMAIN-SUFFIX,maps.yandex.net
+DOMAIN-SUFFIX,api-maps.yandex.ru
+DOMAIN-SUFFIX,taxi.yandex.ru
+DOMAIN-SUFFIX,go.yandex
+DOMAIN-SUFFIX,drive.yandex.ru
+DOMAIN-SUFFIX,rasp.yandex.ru
+DOMAIN-SUFFIX,travel.yandex.ru
+
+# --- Такси, каршеринг и парковки ---
+DOMAIN-SUFFIX,taximaxim.ru
+DOMAIN-SUFFIX,taxsee.com
+DOMAIN-SUFFIX,city-mobil.ru
+DOMAIN-SUFFIX,delimobil.ru
+DOMAIN-SUFFIX,belkacar.ru
+DOMAIN-SUFFIX,citydrive.ru
+DOMAIN-SUFFIX,parking.mos.ru
+
+# --- РЖД, пригородные поезда и автобусы ---
+DOMAIN-SUFFIX,rzd.ru
+DOMAIN-SUFFIX,central-ppk.ru
+DOMAIN-SUFFIX,tutu.ru
+DOMAIN-SUFFIX,busfor.ru
+
+# --- Авиабилеты, авиакомпании и отели ---
+DOMAIN-SUFFIX,aviasales.ru
+DOMAIN-SUFFIX,avs.io
+DOMAIN-SUFFIX,aeroflot.ru
+DOMAIN-SUFFIX,s7.ru
+DOMAIN-SUFFIX,pobeda.aero
+DOMAIN-SUFFIX,uralairlines.ru
+DOMAIN-SUFFIX,utair.ru
+DOMAIN-SUFFIX,nordwindairlines.ru
+DOMAIN-SUFFIX,smartavia.ru
+DOMAIN-SUFFIX,rossiya-airlines.com
+DOMAIN-SUFFIX,ostrovok.ru
+DOMAIN-SUFFIX,onetwotrip.com

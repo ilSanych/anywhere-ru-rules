@@ -1,0 +1,51 @@
+# Anywhere Routing Rule Set (.arrs)
+# Прямые маршруты (DIRECT) для российских маркетплейсов, классифайдов и служб доставки.
+# После импорта в Anywhere назначьте этому набору политику Direct и разместите выше общих прокси-правил.
+
+# --- Ozon ---
+DOMAIN-SUFFIX,ozon.ru
+DOMAIN-SUFFIX,ozone.ru
+DOMAIN-SUFFIX,ozonusercontent.com
+
+# --- Wildberries ---
+DOMAIN-SUFFIX,wildberries.ru
+DOMAIN-SUFFIX,wb.ru
+DOMAIN-SUFFIX,wbbasket.ru
+DOMAIN-SUFFIX,wbstatic.net
+
+# --- Яндекс Маркет, Еда, Лавка, Доставка ---
+DOMAIN-SUFFIX,market.yandex.ru
+DOMAIN-SUFFIX,eda.yandex.ru
+DOMAIN-SUFFIX,lavka.yandex.ru
+DOMAIN-SUFFIX,dostavka.yandex.ru
+DOMAIN-SUFFIX,yastatic.net
+DOMAIN-SUFFIX,yandex.net
+
+# --- Мегамаркет, Купер, Самокат ---
+DOMAIN-SUFFIX,megamarket.ru
+DOMAIN-SUFFIX,kuper.ru
+DOMAIN-SUFFIX,sbermarket.ru
+DOMAIN-SUFFIX,samokat.ru
+
+# --- Авито и Юла ---
+DOMAIN-SUFFIX,avito.ru
+DOMAIN-SUFFIX,avito.st
+DOMAIN-SUFFIX,youla.ru
+
+# --- Lamoda, Детский мир, DNS, М.Видео, Эльдорадо, Ситилинк, ВсеИнструменты ---
+DOMAIN-SUFFIX,lamoda.ru
+DOMAIN-SUFFIX,detmir.ru
+DOMAIN-SUFFIX,dns-shop.ru
+DOMAIN-SUFFIX,mvideo.ru
+DOMAIN-SUFFIX,eldorado.ru
+DOMAIN-SUFFIX,citilink.ru
+DOMAIN-SUFFIX,vseinstrumenti.ru
+
+# --- Службы доставки и логистика ---
+DOMAIN-SUFFIX,cdek.ru
+DOMAIN-SUFFIX,pochta.ru
+DOMAIN-SUFFIX,boxberry.ru
+DOMAIN-SUFFIX,5post.ru
+DOMAIN-SUFFIX,dellin.ru
+DOMAIN-SUFFIX,pecom.ru
+DOMAIN-SUFFIX,dpd.ru

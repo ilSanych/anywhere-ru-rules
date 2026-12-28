@@ -1,0 +1,23 @@
+# Anywhere Routing Rule Set (.arrs)
+# Прямые маршруты (DIRECT) для Госуслуг, ФНС и базовых госсервисов РФ.
+# После импорта в Anywhere назначьте этому набору политику Direct и разместите выше общих прокси-правил.
+
+# --- Госуслуги и инфраструктура портала ---
+DOMAIN-SUFFIX,gosuslugi.ru
+DOMAIN-SUFFIX,gu-st.ru
+
+# --- ФНС России и налоговые сервисы ---
+DOMAIN-SUFFIX,nalog.gov.ru
+DOMAIN-SUFFIX,nalog.ru
+
+# --- Социальный фонд, ГИС ГМП, ФССП и смежные ведомства ---
+DOMAIN-SUFFIX,sfr.gov.ru
+DOMAIN-SUFFIX,pfr.gov.ru
+DOMAIN-SUFFIX,fss.ru
+DOMAIN-SUFFIX,fssp.gov.ru
+DOMAIN-SUFFIX,roskazna.gov.ru
+DOMAIN-SUFFIX,zakupki.gov.ru
+DOMAIN-SUFFIX,rosreestr.gov.ru
+DOMAIN-SUFFIX,mvd.ru
+DOMAIN-SUFFIX,gibdd.ru
+DOMAIN-SUFFIX,mos.ru

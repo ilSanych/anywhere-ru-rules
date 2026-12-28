@@ -1,0 +1,44 @@
+# Anywhere Routing Rule Set (.arrs)
+# Прямые маршруты (DIRECT) для российских операторов связи, соцсетей и медиасервисов.
+# После импорта в Anywhere назначьте этому набору политику Direct и разместите выше общих прокси-правил.
+
+# --- Мобильные операторы и провайдеры связи ---
+DOMAIN-SUFFIX,mts.ru
+DOMAIN-SUFFIX,megafon.ru
+DOMAIN-SUFFIX,beeline.ru
+DOMAIN-SUFFIX,t2.ru
+DOMAIN-SUFFIX,tele2.ru
+DOMAIN-SUFFIX,yota.ru
+DOMAIN-SUFFIX,rt.ru
+DOMAIN-SUFFIX,rostelecom.ru
+DOMAIN-SUFFIX,ttk.ru
+DOMAIN-SUFFIX,dom.ru
+DOMAIN-SUFFIX,ertelecom.ru
+
+# --- VK, Одноклассники, Mail.ru и Дзен ---
+DOMAIN-SUFFIX,vk.com
+DOMAIN-SUFFIX,vk.ru
+DOMAIN-SUFFIX,vkvideo.ru
+DOMAIN-SUFFIX,vk-portal.net
+DOMAIN-SUFFIX,userapi.com
+DOMAIN-SUFFIX,vkuseraudio.net
+DOMAIN-SUFFIX,vkuservideo.net
+DOMAIN-SUFFIX,ok.ru
+DOMAIN-SUFFIX,mycdn.me
+DOMAIN-SUFFIX,mail.ru
+DOMAIN-SUFFIX,imgsmail.ru
+DOMAIN-SUFFIX,dzen.ru
+DOMAIN-SUFFIX,dzeninfra.ru
+
+# --- Кинопоиск, Яндекс Музыка, Иви, Wink, Kion, Premier, Start, Rutube, Звук, Okko ---
+DOMAIN-SUFFIX,kinopoisk.ru
+DOMAIN-SUFFIX,music.yandex.ru
+DOMAIN-SUFFIX,ivi.ru
+DOMAIN-SUFFIX,wink.ru
+DOMAIN-SUFFIX,kion.ru
+DOMAIN-SUFFIX,premier.one
+DOMAIN-SUFFIX,start.ru
+DOMAIN-SUFFIX,rutube.ru
+DOMAIN-SUFFIX,smotrim.ru
+DOMAIN-SUFFIX,zvuk.com
+DOMAIN-SUFFIX,okko.tv
