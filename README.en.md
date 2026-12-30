@@ -32,6 +32,12 @@ Open the desired link on a device with Anywhere installed:
 - The subdomains `finance.ozon.ru`, `maps.yandex.net`, and `parking.mos.ru` are intentionally kept in the individual topic files so that each set works standalone when imported separately (in the combined file, they are already covered by `ozon.ru`, `yandex.net`, and `mos.ru`).
 - The authentication domains `passport.yandex.ru` and `sso.yandex.ru` are included in both the banks and marketplaces topic files for standalone use and appear once in `ru-bundle-direct.arrs`.
 
+## Updates and Feedback
+
+- Quick import links point to the `main` branch, so rule sets stay up to date without changing the link in the client.
+- New domains are added as needed.
+- If a Russian service still routes through the proxy, open an [Issue](https://github.com) in the repository with the service name, the domain (if known), and the matching rule set file.
+
 ## License
 
 This project is licensed under the [BSD 2-Clause License](LICENSE). Copyright (c) 2026, ilSanych.
