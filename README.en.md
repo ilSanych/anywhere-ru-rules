@@ -36,7 +36,7 @@ Open the desired link on a device with Anywhere installed:
 
 - Quick import links point to the `main` branch, so rule sets stay up to date without changing the link in the client.
 - New domains are added as needed.
-- If a Russian service still routes through the proxy, open an [Issue](https://github.com) in the repository with the service name, the domain (if known), and the matching rule set file.
+- If a Russian service still routes through the proxy, open an [Issue](../../issues/new) in the repository with the service name, the domain (if known), and the matching rule set file.
 
 ## License
 
