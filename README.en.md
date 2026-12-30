@@ -30,7 +30,7 @@ Open the desired link on a device with Anywhere installed:
 - If you connect the combined `ru-bundle-direct.arrs` file, you do not need to add the individual `ru-*-direct.arrs` sets.
 - All rules use the `DOMAIN-SUFFIX` format and automatically cover root domains and subdomains.
 - The subdomains `finance.ozon.ru`, `maps.yandex.net`, and `parking.mos.ru` are intentionally kept in the individual topic files so that each set works standalone when imported separately (in the combined file, they are already covered by `ozon.ru`, `yandex.net`, and `mos.ru`).
-- The authentication domains `passport.yandex.ru` and `sso.yandex.ru` are included in both the banks and marketplaces topic files for standalone use and appear once in `ru-all-direct.arrs`.
+- The authentication domains `passport.yandex.ru` and `sso.yandex.ru` are included in both the banks and marketplaces topic files for standalone use and appear once in `ru-bundle-direct.arrs`.
 
 ## License
 
